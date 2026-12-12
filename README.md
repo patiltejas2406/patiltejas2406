@@ -98,3 +98,8 @@ I'm open to connecting with people across business, technology, finance, product
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=patiltejas2406&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=patiltejas2406&theme=tokyonight&hide_border=true)
+---
+
+## 🐍 Contribution Activity
+
+![GitHub Contribution Snake](https://raw.githubusercontent.com/patiltejas2406/patiltejas2406/output/github-contribution-grid-snake.svg)
