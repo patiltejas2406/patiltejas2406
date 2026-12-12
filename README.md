@@ -27,7 +27,7 @@ An AI-powered business intelligence platform designed to support deal evaluation
 
 **Areas:** Business Intelligence · M&A · AI · Financial Analysis · Risk Assessment
 
-[View Project]((https://github.com/patiltejas2406/DealGuard-AI))
+[View Project](https://github.com/patiltejas2406/DealGuard-AI)
 
 ### NexFolio — Investment & Portfolio Intelligence
 
