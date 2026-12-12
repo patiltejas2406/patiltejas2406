@@ -27,6 +27,8 @@ An AI-powered business intelligence platform designed to support deal evaluation
 
 **Areas:** Business Intelligence · M&A · AI · Financial Analysis · Risk Assessment
 
+[View Project]((https://github.com/patiltejas2406/DealGuard-AI))
+
 ### NexFolio — Investment & Portfolio Intelligence
 
 A collaborative FinTech project focused on investment analysis, portfolio intelligence, market data and tax calculations.
@@ -48,6 +50,8 @@ A collaborative platform connecting surplus campus food with students through af
 An AI-based application designed to help users interact with and extract useful information from resumes.
 
 **Areas:** Artificial Intelligence · Python · Application Development
+
+[View Project](https://github.com/patiltejas2406/AI-Resume-Q-A-Analyzer)
 
 ---
 
@@ -85,3 +89,12 @@ I'm open to connecting with people across business, technology, finance, product
 ---
 
 *Building at the intersection of business and technology.*
+---
+
+## 📊 GitHub Overview
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=patiltejas2406&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=patiltejas2406&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=patiltejas2406&theme=tokyonight&hide_border=true)
